@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDSYMPTOM AI - Tibbiyot Talabalari uchun Raqamli Yordamchi</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="40" height="40" rx="8" fill="#4F46E5"/>
+                        <path d="M20 10L20 30M10 20L30 20" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                    <span>MEDSYMPTOM AI</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#features">Imkoniyatlar</a></li>
+                    <li><a href="#how-it-works">Qanday ishlaydi</a></li>
+                    <li><a href="#technology">Texnologiya</a></li>
+                    <li><a href="#demo" class="btn-primary">Demo</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="badge">Sun'iy Intellekt Asosida</span>
+                    <h1>Tibbiyot Talabalari uchun <span class="gradient-text">Raqamli Klinik Yordamchi</span></h1>
+                    <p class="hero-description">
+                        Simptomlar asosida kasalliklarni aniqlash, differensial diagnostika qilish va klinik fikrlashni rivojlantirish uchun zamonaviy platforma
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#demo" class="btn-primary btn-large">Demo ko'rish</a>
+                        <a href="#how-it-works" class="btn-secondary btn-large">Batafsil ma'lumot</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">1000+</span>
+                            <span class="stat-label">Kasalliklar bazasi</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">AI</span>
+                            <span class="stat-label">Tahlil algoritmi</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">24/7</span>
+                            <span class="stat-label">Mavjud</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="mockup-container">
+                        <div class="mockup-phone">
+                            <div class="phone-screen">
+                                <div class="demo-content">
+                                    <h3>Simptomlarni kiriting</h3>
+                                    <div class="symptom-input">
+                                        <div class="symptom-tag">Bosh og'rig'i</div>
+                                        <div class="symptom-tag">Isitma</div>
+                                        <div class="symptom-tag">Nafas qisilishi</div>
+                                    </div>
+                                    <div class="diagnosis-result">
+                                        <div class="result-item">
+                                            <span class="probability">85%</span>
+                                            <span class="disease">Gripp</span>
+                                        </div>
+                                        <div class="result-item">
+                                            <span class="probability">65%</span>
+                                            <span class="disease">Bronxit</span>
+                                        </div>
+                                        <div class="result-item">
+                                            <span class="probability">45%</span>
+                                            <span class="disease">Pnevmoniya</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Imkoniyatlar</span>
+                <h2>Nima uchun MEDSYMPTOM AI?</h2>
+                <p>Tibbiyot ta'limida raqamli texnologiyalarning kuchini his eting</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 11l3 3L22 4"/>
+                            <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+                        </svg>
+                    </div>
+                    <h3>Simptom Tahlili</h3>
+                    <p>Kiritilgan simptomlar asosida ehtimoliy kasalliklarni aniqlash va tahlil qilish</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3>Differensial Diagnostika</h3>
+                    <p>O'xshash kasalliklarni taqqoslash va farqli klinik belgilarni ko'rsatish</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Patogenez Tushuntirish</h3>
+                    <p>Kasallik rivojlanish mexanizmini bosqichma-bosqich tushuntirish</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>
+                        </svg>
+                    </div>
+                    <h3>Klinik Protokollar</h3>
+                    <p>O'zbekiston va xalqaro klinik protokollar asosida davolash usullari</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3>Test va Mashqlar</h3>
+                    <p>Klinik vaziyatlar va test savollar orqali bilimni mustahkamlash</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M3 9h18M9 21V9"/>
+                        </svg>
+                    </div>
+                    <h3>Qulay Interfeys</h3>
+                    <p>Mobil qurilmalar uchun optimallashtirilgan sodda va tushunarli interfeys</p>
+                </div>
+            </div>
+        </div>
+    <!-- </section>
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Jarayon</span>
+                <h2>Qanday ishlaydi?</h2>
+                <p>7 bosqichda kasallikni aniqlashdan davolashgacha</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Simptomlarni kiritish</h3>
+                        <p>Bemorda kuzatilayotgan asosiy simptomlarni ilovaga kiriting</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Ma'lumotlar bazasi bilan solishtirish</h3>
+                        <p>Kiritilgan simptomlar tibbiy ma'lumotlar bazasi bilan taqqoslanadi</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Sun'iy intellekt tahlili</h3>
+                        <p>AI algoritmi eng ehtimoliy kasalliklar ro'yxatini shakllantiradi</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Differensial diagnostika</h3>
+                        <p>O'xshash kasalliklarning farqli klinik belgilari ko'rsatiladi</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Batafsil tibbiy ma'lumot</h3>
+                        <p>Etiologiya, patogenez, klinik simptomlar va diagnostika usullari</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">06</div>
+                    <div class="step-content">
+                        <h3>Davolash protokollari</h3>
+                        <p>Xalqaro klinik protokollar asosida davolash usullari</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">07</div>
+                    <div class="step-content">
+                        <h3>O'quv moduli</h3>
+                        <p>Klinik vaziyatlar, test savollar va diagnostik mashqlar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Demo Section -->
+    <!-- <section id="demo" class="demo">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Demo</span>
+                <h2>Ilovani sinab ko'ring</h2>
+                <p>Simptomlarni kiriting va natijani ko'ring</p>
+            </div>
+            <div class="demo-container">
+                <div class="demo-input">
+                    <h3>Simptomlarni tanlang</h3>
+                    <div class="symptom-selector">
+                        <button class="symptom-btn" onclick="addSymptom('Bosh og\'rig\'i')">Bosh og'rig'i</button>
+                        <button class="symptom-btn" onclick="addSymptom('Isitma')">Isitma</button>
+                        <button class="symptom-btn" onclick="addSymptom('Yo\'tal')">Yo'tal</button>
+                        <button class="symptom-btn" onclick="addSymptom('Nafas qisilishi')">Nafas qisilishi</button>
+                        <button class="symptom-btn" onclick="addSymptom('Ko\'krak og\'rig\'i')">Ko'krak og'rig'i</button>
+                        <button class="symptom-btn" onclick="addSymptom('Holsizlik')">Holsizlik</button>
+                    </div>
+                    <div id="selected-symptoms" class="selected-symptoms"></div>
+                    <button class="btn-primary" onclick="analyzeSymptoms()">Tahlil qilish</button>
+                </div>
+                <div class="demo-output">
+                    <h3>Tahlil natijalari</h3>
+                    <div id="results" class="results-container">
+                        <p class="placeholder-text">Simptomlarni tanlang va tahlil qilish tugmasini bosing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Technology Section -->
+    <!-- <section id="technology" class="technology">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Texnologiya</span>
+                <h2>Zamonaviy Texnologiyalar</h2>
+                <p>Ishonchli va samarali yechim uchun eng yaxshi texnologiyalar</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>Frontend</h4>
+                    <p>Flutter / React Native</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Backend</h4>
+                    <p>Python (Django / FastAPI)</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Ma'lumotlar bazasi</h4>
+                    <p>PostgreSQL</p>
+                </div>
+                <div class="tech-card">
+                    <h4>Sun'iy Intellekt</h4>
+                    <p>Machine Learning</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Target Audience Section -->
+    <!-- <section class="audience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Kimlar uchun</span>
+                <h2>Maqsadli Auditoriya</h2>
+            </div>
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-icon">👨‍🎓</div>
+                    <h3>Tibbiyot talabalari</h3>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">👨‍⚕️</div>
+                    <h3>Internlar</h3>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">👩‍⚕️</div>
+                    <h3>Rezidentlar</h3>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">🩺</div>
+                    <h3>Yosh shifokorlar</h3>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- CTA Section -->
+    <!-- <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Klinik fikrlashni rivojlantiring</h2>
+                <p>MEDSYMPTOM AI bilan tibbiyot ta'limida yangi bosqichga o'ting</p>
+                <a href="#demo" class="btn-primary btn-large">Hoziroq boshlang</a>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="#4F46E5"/>
+                            <path d="M20 10L20 30M10 20L30 20" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                        <span>MEDSYMPTOM AI</span>
+                    </div>
+                    <p>Tibbiyot talabalari uchun raqamli klinik yordamchi</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Loyiha</h4>
+                    <ul>
+                        <li><a href="#features">Imkoniyatlar</a></li>
+                        <li><a href="#how-it-works">Qanday ishlaydi</a></li>
+                        <li><a href="#technology">Texnologiya</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Aloqa</h4>
+                    <ul>
+                        <li><a href="mailto:info@medsymptom.uz">info@medsymptom.uz</a></li>
+                        <li><a href="tel:+998901234567">+998 90 123 45 67</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MEDSYMPTOM AI. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
